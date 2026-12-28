@@ -1,3 +1,36 @@
 # Public-findings
 
-Excludes findings that are undisclosed or could result in a loss of funds when known by others.
+# ChrisRan | Security Researcher
+
+Focus on:
+Solana, Rust and DeFi protocols.
+
+## Areas of Expertise
+
+- Solana & Anchor
+- AMM / CLMM
+- Lending Protocols
+- Liquid Staking
+- DeFi Economic 
+- ZK Circuit
+- formal verfication
+
+## Public Findings
+
+| Protocol | Severity | Status | Report |
+|----------|----------|--------|--------|
+| Sunrise Stake | 2 Critical | — | PDF |
+| Exceed Finance | Low | — | PDF |
+| Kamino Farms | Low | — | PDF |
+| Midas | Low | — | PDF |
+
+## Disclosure Policy
+
+This repository contains selected public findings only.
+Undisclosed findings and sensitive vulnerability details
+that could put user funds at risk are excluded.
+
+## Contact
+
+- X:@ChrisRanAn
+- Email: ra3964@nyu.edu
