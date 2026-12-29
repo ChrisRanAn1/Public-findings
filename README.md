@@ -17,12 +17,15 @@ EVM,Solana, Solidity, Rust and DeFi protocols.
 
 ## Public Findings
 
-| Protocol | Severity | Status | Report |
-|----------|----------|--------|--------|
-| Sunrise Stake | 2 Critical | — | PDF |
-| Exceed Finance | Low | — | PDF |
-| Kamino Farms | Low | — | PDF |
-| Midas | Low | — | PDF |
+| Protocol | Severity | Status |
+|----------|----------|--------|
+| Sunrise Stake(solana/Refi) | 2 Critical | — | 
+| Nosana(solana/staking) | 1 medium 2 low | private |
+| Exceed Finance | Low | — | 
+| Kamino Farms | Low | — |
+| Midas(solana/vault) | Low | — | 
+| Mixoor | 2 critical | private |
+
 
 ## Disclosure Policy
 
