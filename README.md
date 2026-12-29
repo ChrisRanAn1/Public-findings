@@ -1,21 +1,5 @@
 # Public-findings
 
-# ChrisRan | Security Researcher
-
-EVM,Solana, Solidity, Rust and DeFi protocols.
-
-## Areas of Expertise
-
-- Solana & Anchor
-- AMM / CLMM
-- Lending Protocols
-- Liquid Staking
-- bridge
-- DeFi Economic 
-- ZK Circuit
-- formal verfication
-
-## Public Findings
 
 | Protocol | Severity | Report |
 |----------|----------|--------|
