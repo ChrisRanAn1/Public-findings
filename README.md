@@ -21,7 +21,7 @@ EVM,Solana, Solidity, Rust and DeFi protocols.
 |----------|----------|--------|
 | Sunrise Stake(solana/stakinig) | 2 Critical |https://github.com/ChrisRanAn1/Public-findings/blob/main/(critical)Sunrise_Security_Report.pdf| 
 | Nosana(solana/staking) | 1 medium 2 low | still private |
-| Exceed Finance(solana/vault) | Low |  | 
+| Exceed Finance(solana/vault) | Low | https://github.com/ChrisRanAn1/Public-findings/blob/main/(low)Exceed_Security_Report.pdf | 
 | Kamino Farms(solana) | Low | — |
 | Midas(solana/vault) | Low | — | 
 | Mixoor(solana/zk) | 2 critical | still private |
