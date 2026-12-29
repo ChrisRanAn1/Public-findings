@@ -2,8 +2,7 @@
 
 # ChrisRan | Security Researcher
 
-Focus on:
-Solana, Rust and DeFi protocols.
+EVM,Solana, Solidity, Rust and DeFi protocols.
 
 ## Areas of Expertise
 
@@ -11,6 +10,7 @@ Solana, Rust and DeFi protocols.
 - AMM / CLMM
 - Lending Protocols
 - Liquid Staking
+- bridge
 - DeFi Economic 
 - ZK Circuit
 - formal verfication
