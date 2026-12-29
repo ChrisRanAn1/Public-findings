@@ -10,6 +10,7 @@
 | Midas(solana/vault) | Low |https://github.com/ChrisRanAn1/Public-findings/blob/main/(low)Midas_Security_Report.pdf| 
 | Mixoor(solana/zk) | 2 critical | still private |
 | Fixed Ratio Trading(solana/token swap) | 1 High 1 low | still private |
+| MetaPlex Auction House(solana/nft market) | 2 medium 5 low | still private |
 
 
 ## Disclosure Policy
